@@ -1,0 +1,155 @@
+{
+  "manifest_version": 3,
+  "name": "Fomo Web Helper: Open Any Token on Fomo Terminal",
+  "short_name": "Fomo Helper",
+  "version": "2.0.0",
+  "description": "Open any token from DexScreener, pump.fun, GMGN, Axiom and more on Fomo web in one click. Independent tool, not by Fomo.",
+  "minimum_chrome_version": "110",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_title": "Fomo Web Helper",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": [
+    "storage",
+    "contextMenus",
+    "scripting",
+    "activeTab",
+    "favicon"
+  ],
+  "host_permissions": [
+    "*://*.dexscreener.com/*",
+    "*://*.birdeye.so/*",
+    "*://*.geckoterminal.com/*",
+    "*://*.dextools.io/*",
+    "*://*.defined.fi/*",
+    "*://*.dex.coinmarketcap.com/*",
+    "*://*.ave.ai/*",
+    "*://*.axiom.trade/*",
+    "*://*.gmgn.ai/*",
+    "*://*.photon-sol.tinyastro.io/*",
+    "*://*.bullx.io/*",
+    "*://*.padre.gg/*",
+    "*://*.trojan.com/*",
+    "*://*.nova.trade/*",
+    "*://*.pump.fun/*",
+    "*://*.bonk.fun/*",
+    "*://*.letsbonk.fun/*",
+    "*://*.bags.fm/*",
+    "*://*.believe.app/*",
+    "*://*.four.meme/*",
+    "*://*.zora.co/*",
+    "*://*.clanker.world/*",
+    "*://*.flaunch.gg/*",
+    "*://*.jup.ag/*",
+    "*://*.raydium.io/*",
+    "*://*.meteora.ag/*",
+    "*://*.app.uniswap.org/*",
+    "*://*.pancakeswap.finance/*",
+    "*://*.solscan.io/*",
+    "*://*.etherscan.io/*",
+    "*://*.basescan.org/*",
+    "*://*.bscscan.com/*",
+    "*://*.monadscan.com/*",
+    "*://*.rugcheck.xyz/*",
+    "*://*.bubblemaps.io/*",
+    "*://*.solsniffer.com/*",
+    "*://*.kolscan.io/*",
+    "*://*.phantom.com/*",
+    "*://*.web3.okx.com/*",
+    "*://*.web3.binance.com/*",
+    "*://*.app.hyperliquid.xyz/*",
+    "https://api.dexscreener.com/*"
+  ],
+  "optional_host_permissions": [
+    "*://*/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.dexscreener.com/*",
+        "*://*.birdeye.so/*",
+        "*://*.geckoterminal.com/*",
+        "*://*.dextools.io/*",
+        "*://*.defined.fi/*",
+        "*://*.dex.coinmarketcap.com/*",
+        "*://*.ave.ai/*",
+        "*://*.axiom.trade/*",
+        "*://*.gmgn.ai/*",
+        "*://*.photon-sol.tinyastro.io/*",
+        "*://*.bullx.io/*",
+        "*://*.padre.gg/*",
+        "*://*.trojan.com/*",
+        "*://*.nova.trade/*",
+        "*://*.pump.fun/*",
+        "*://*.bonk.fun/*",
+        "*://*.letsbonk.fun/*",
+        "*://*.bags.fm/*",
+        "*://*.believe.app/*",
+        "*://*.four.meme/*",
+        "*://*.zora.co/*",
+        "*://*.clanker.world/*",
+        "*://*.flaunch.gg/*",
+        "*://*.jup.ag/*",
+        "*://*.raydium.io/*",
+        "*://*.meteora.ag/*",
+        "*://*.app.uniswap.org/*",
+        "*://*.pancakeswap.finance/*",
+        "*://*.solscan.io/*",
+        "*://*.etherscan.io/*",
+        "*://*.basescan.org/*",
+        "*://*.bscscan.com/*",
+        "*://*.monadscan.com/*",
+        "*://*.rugcheck.xyz/*",
+        "*://*.bubblemaps.io/*",
+        "*://*.solsniffer.com/*",
+        "*://*.kolscan.io/*",
+        "*://*.phantom.com/*",
+        "*://*.web3.okx.com/*",
+        "*://*.web3.binance.com/*",
+        "*://*.app.hyperliquid.xyz/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "icons/icon-128.png"
+      ],
+      "matches": [
+        "*://*/*"
+      ]
+    }
+  ],
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+F"
+      }
+    },
+    "trade-current": {
+      "suggested_key": {
+        "default": "Alt+Shift+T"
+      },
+      "description": "Open the token on this page on Fomo"
+    }
+  }
+}
