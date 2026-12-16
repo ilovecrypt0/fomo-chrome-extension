@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Fomo Web Helper: Open Any Token on Fomo Terminal",
   "short_name": "Fomo Helper",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "Open any token from DexScreener, pump.fun, GMGN, Axiom and more on Fomo web in one click. Independent tool, not by Fomo.",
   "minimum_chrome_version": "110",
   "icons": {

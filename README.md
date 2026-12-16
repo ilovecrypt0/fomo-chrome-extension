@@ -27,10 +27,12 @@ Every site has its own mode:
 | Mode | What happens on a token page |
 | --- | --- |
 | Button | Shows the Trade on Fomo button. This is the default. |
-| Redirect | Opens the token on Fomo by itself. A short notice gives you 2 seconds to cancel. Going back does not redirect again. |
+| Redirect | Opens the token on Fomo by itself. A short notice lets you cancel before the timer runs out. Going back does not redirect again. |
 | Off | Nothing. |
 
 <img src="docs/redirect-notice.png" width="380" alt="Redirect notice with a Cancel button">
+
+The timer is 2 seconds by default. In Settings you can set it anywhere from 0 to 10 seconds. At 0 there is no notice and the token opens on Fomo at once.
 
 ## The popup
 
@@ -52,7 +54,7 @@ All 40 sites in one list, grouped by type, with a filter field. Change one site 
 
 ### Settings
 
-Open Fomo in a new tab or the same one, switch to the compact button, reset the button's position, and see the shortcuts.
+Open Fomo in a new tab or the same one, switch to the compact button, reset the button's position, set the redirect timer, and see the shortcuts.
 
 <img src="docs/settings.png" width="300" alt="Settings tab">
 
@@ -137,6 +139,10 @@ python3 tools/tests/e2e.py
 ```
 
 The first one checks 51 page links. The second one needs Playwright for Python and loads the extension in Chromium.
+
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md).
 
 ## About
 

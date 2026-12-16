@@ -1,5 +1,5 @@
 import {
-  SITES, CATEGORIES, REF_CODE, GUIDE_URL, homeUrl, withDefaults, customSite, cleanHost, siteFor,
+  SITES, CATEGORIES, REF_CODE, GUIDE_URL, homeUrl, withDefaults, customSite, cleanHost, siteFor, MAX_REDIRECT_DELAY, clampDelay,
 } from '../lib/core.js';
 
 const $ = (id) => document.getElementById(id);
@@ -32,7 +32,7 @@ const I = {
 
 const MODES = [
   ['button', 'Button', 'Shows a Trade on Fomo button on the token page'],
-  ['redirect', 'Redirect', 'Sends the token page to Fomo by itself, with 2 seconds to cancel'],
+  ['redirect', 'Redirect', 'Sends the token page to Fomo by itself'],
   ['off', 'Off', 'Does nothing on this site'],
 ];
 const STATUS_TEXT = {
@@ -179,7 +179,26 @@ async function removeSite(name) {
   refresh();
 }
 
+function showDelay() {
+  const n = settings.redirectDelay;
+  $('delayVal').textContent = n ? `${n} s` : 'Instant';
+  $('delayDown').disabled = n <= 0;
+  $('delayUp').disabled = n >= MAX_REDIRECT_DELAY;
+  $('redirectLegend').textContent = n
+    ? `Sends the token page to Fomo by itself. You have ${n} ${n === 1 ? 'second' : 'seconds'} to cancel.`
+    : 'Sends the token page to Fomo at once.';
+}
+
+function stepDelay(by) {
+  settings.redirectDelay = clampDelay(settings.redirectDelay + by);
+  showDelay();
+  saveSettings();
+}
+
 function bindSettings() {
+  showDelay();
+  $('delayDown').addEventListener('click', () => stepDelay(-1));
+  $('delayUp').addEventListener('click', () => stepDelay(1));
   $('optNewTab').checked = settings.newTab;
   $('optCompact').checked = settings.compact;
   $('optNewTab').addEventListener('change', (e) => { settings.newTab = e.target.checked; saveSettings(); });

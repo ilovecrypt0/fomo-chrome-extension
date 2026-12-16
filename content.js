@@ -4,7 +4,6 @@
 
   const HOST = location.hostname.replace(/^www\./, '');
   const POS_KEY = `pos:${HOST}`;
-  const REDIRECT_DELAY = 1800;
 
   let lastUrl = '';
   let seq = 0;
@@ -56,7 +55,7 @@
       font: 500 12px/1 Inter, ui-sans-serif, system-ui, sans-serif; cursor: pointer; transition: background .15s;
     }
     .toast button:hover { background: #1b1a26; }
-    .bar { position: absolute; left: 0; bottom: 0; height: 2px; width: 100%; transform-origin: left; background: #516af6; animation: bar ${REDIRECT_DELAY}ms linear both; }
+    .bar { position: absolute; left: 0; bottom: 0; height: 2px; width: 100%; transform-origin: left; background: #516af6; animation: bar var(--wait, 2000ms) linear both; }
     @keyframes bar { from { transform: scaleX(0); } to { transform: scaleX(1); } }
     @media (prefers-reduced-motion: reduce) { .wrap, .bar { animation: none; } a.pill, .go, .x { transition: none; } }
   `;
@@ -198,18 +197,26 @@
     }
     if (went) return showButton(target, opts);
 
+    const wait = Math.max(0, Number(opts.delay ?? 2)) * 1000;
+    if (!wait) {
+      mark();
+      location.assign(target.url);
+      return;
+    }
+
     const root = mount();
     shownUrl = target.url;
     const stay = el('button', { type: 'button', text: 'Cancel' });
     const toast = el('div', { class: 'pill toast', role: 'status' }, [
       logo(), el('span', { class: 'label', text: phrase('Opening', target) }), stay, el('i', { class: 'bar' }),
     ]);
+    toast.style.setProperty('--wait', `${wait}ms`);
     root.append(el('div', { class: 'wrap' }, [toast]));
 
     redirectTimer = setTimeout(() => {
       mark();
       location.assign(target.url);
-    }, REDIRECT_DELAY);
+    }, wait);
     stay.addEventListener('click', () => {
       mark();
       showButton(target, opts);

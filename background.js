@@ -157,7 +157,7 @@ const handlers = {
       return { mode: 'none', retry: true };
     }
     if (!target) return { mode: 'none' };
-    return { mode, target, newTab: settings.newTab, compact: settings.compact };
+    return { mode, target, newTab: settings.newTab, compact: settings.compact, delay: settings.redirectDelay };
   },
 };
 

@@ -56,7 +56,7 @@
       </div>
       <dl class="legend">
         <div><dt>Button</dt><dd>Shows a Trade on Fomo button on the token page.</dd></div>
-        <div><dt>Redirect</dt><dd>Sends the token page to Fomo by itself. You have 2 seconds to cancel.</dd></div>
+        <div><dt>Redirect</dt><dd id="redirectLegend"></dd></div>
         <div><dt>Off</dt><dd>Does nothing on that site.</dd></div>
       </dl>
 
@@ -77,6 +77,18 @@
         <div class="row">
           <span class="row-label">Button position<small>Drag it on the page to move it</small></span>
           <button class="btn" id="resetPos" type="button">Reset</button>
+        </div>
+      </div>
+
+      <h2>Redirect</h2>
+      <div class="panel">
+        <div class="row">
+          <span class="row-label">Redirect timer<small>0 opens Fomo at once</small></span>
+          <div class="stepper" role="group" aria-label="Redirect timer in seconds">
+            <button type="button" id="delayDown" aria-label="One second less"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 8h8"/></svg></button>
+            <output id="delayVal" aria-live="polite"></output>
+            <button type="button" id="delayUp" aria-label="One second more"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 8h8M8 4v8"/></svg></button>
+          </div>
         </div>
       </div>
 
