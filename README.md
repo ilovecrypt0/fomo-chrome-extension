@@ -2,6 +2,8 @@
 
 A Chrome extension that opens the token you are looking at on [Fomo web](https://fomo.family). It works on DexScreener, pump.fun, GMGN, Axiom and 36 other sites.
 
+Made by [fomotrading.app](https://fomotrading.app/).
+
 ![Fomo Web Helper](docs/hero.png)
 
 ## What it does
@@ -140,12 +142,31 @@ python3 tools/tests/e2e.py
 
 The first one checks 51 page links. The second one needs Playwright for Python and loads the extension in Chromium.
 
+## Fomo referral code
+
+Links opened by this extension carry the referral code `GEMQUEENX`. If you do not have a Fomo account yet, you do not need to type anything: sign up after following one of those links and the code is applied.
+
+| | |
+| --- | --- |
+| Code | `GEMQUEENX` |
+| What a new account gets | 10% off Fomo's 0.50% trading fee, which makes it 0.45% |
+| What stays the same | Trades charged at the 0.05% rate and the fixed fees on small Solana trades |
+| When it can be added | Only until the account's first trade |
+| Direct link | https://fomo.family/r/GemQueenX |
+| In the mobile app | Type the code when the app asks for a referral code at log-in |
+
+If your account has already traded, the code changes nothing for you and the extension works the same.
+
+The maker of this extension earns a share of the fees paid by accounts that join with the code.
+
+The full guide, with Fomo's fee bands, is at [fomotrading.app/referral-code](https://fomotrading.app/referral-code/).
+
 ## Changelog
 
 See [CHANGELOG.md](CHANGELOG.md).
 
 ## About
 
-Not an official Fomo product. Links include the referral code GEMQUEENX.
+Made by [fomotrading.app](https://fomotrading.app/), a site with guides for the Fomo app.
 
-Guides for the Fomo app: [fomotrading.app](https://fomotrading.app/)
+Not an official Fomo product. Links include the referral code GEMQUEENX.
