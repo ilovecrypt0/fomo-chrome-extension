@@ -10,8 +10,6 @@ Made by [fomotrading.app](https://fomotrading.app/).
 
 ![Demo: the button on a token page, the Status tab, the site list and the redirect timer](docs/demo.gif)
 
-The same 34 seconds in full quality: [docs/demo.mp4](docs/demo.mp4)
-
 ## What it does
 
 You find a token on a chart site or a launchpad and want to trade it on Fomo. Without the extension you copy the contract address, open Fomo, paste it into search and pick the right result. With it, a small "Trade on Fomo" button sits on the token page and one click opens the same token on Fomo web.
