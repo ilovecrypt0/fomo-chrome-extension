@@ -1,6 +1,6 @@
 # Fomo Web Helper: Open Any Token on Fomo Terminal
 
-A Chrome extension that opens the token you are looking at on [Fomo web](https://fomo.family). It works on DexScreener, pump.fun, GMGN, Axiom and 36 other sites.
+A Chrome extension that opens the token you are looking at on Fomo web. It works on DexScreener, pump.fun, GMGN, Axiom and 36 other sites.
 
 Made by [fomotrading.app](https://fomotrading.app/).
 
