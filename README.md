@@ -8,7 +8,7 @@ Made by [fomotrading.app](https://fomotrading.app/).
 
 ## Demo
 
-![Demo: the button on a token page, the Status tab, the site list and the redirect timer](docs/demo.gif)
+![Demo: one click from a token page to Fomo, pool links, a mode for each site, the shortcut and the 40 supported sites](docs/demo.webp)
 
 ## What it does
 
