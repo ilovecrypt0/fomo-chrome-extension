@@ -6,6 +6,12 @@ Made by [fomotrading.app](https://fomotrading.app/).
 
 ![Fomo Web Helper](docs/hero.png)
 
+## Demo
+
+![Demo: the button on a token page, the Status tab, the site list and the redirect timer](docs/demo.gif)
+
+The same 34 seconds in full quality: [docs/demo.mp4](docs/demo.mp4)
+
 ## What it does
 
 You find a token on a chart site or a launchpad and want to trade it on Fomo. Without the extension you copy the contract address, open Fomo, paste it into search and pick the right result. With it, a small "Trade on Fomo" button sits on the token page and one click opens the same token on Fomo web.
@@ -92,7 +98,7 @@ These sites change their link formats often. The extension does not depend on on
 
 The extension is not in the Chrome Web Store yet. To load it by hand:
 
-1. Click **Code**, then **Download ZIP** on this page, and unzip the file.
+1. Download the zip from the [latest release](https://github.com/ilovecrypt0/fomo-chrome-extension/releases/latest) and unzip it. (Or click **Code**, then **Download ZIP** on this page.)
 2. Open `chrome://extensions` in Chrome.
 3. Turn on **Developer mode** at the top right.
 4. Click **Load unpacked** and pick the unzipped folder (the one with `manifest.json` in it).
