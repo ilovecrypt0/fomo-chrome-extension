@@ -2,6 +2,8 @@
 
 A Chrome extension that will open the token you're looking at on Fomo web. Works on DexScreener, pump.fun, GMGN, Axiom and 36 others.
 
+**[Get it from the Chrome Web Store](https://chromewebstore.google.com/detail/fomo-web-helper-open-any/ealdofmflkmomfdhdocnedhhfmkgbbke)**
+
 Made by [fomotrading.app](https://fomotrading.app/).
 
 ![Fomo Web Helper](docs/hero.png)
@@ -94,7 +96,9 @@ These sites constantly change their link formats. The extension doesn't rely on 
 
 ## Install
 
-The extension isn't in the Chrome Web Store at the moment. To load it by hand:
+Open the extension's page in the [Chrome Web Store](https://chromewebstore.google.com/detail/fomo-web-helper-open-any/ealdofmflkmomfdhdocnedhhfmkgbbke) and click **Add to Chrome**. Then pin it from the puzzle icon so that the check mark is visible.
+
+To load it by hand instead:
 
 1. Download the zip from the [latest release](https://github.com/ilovecrypt0/fomo-chrome-extension/releases/latest) and unzip it (or click **Code**, then **Download ZIP** on this page).
 2. Open `chrome://extensions` in Chrome.
