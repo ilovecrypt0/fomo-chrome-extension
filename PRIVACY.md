@@ -1,6 +1,6 @@
 # Privacy policy
 
-Fomo Web Helper is a Chrome extension that opens the token shown on the current page on Fomo web. This page says what the extension reads, what it sends and what it keeps.
+Fomo Terminal: Helper For Fomo Web is a Chrome extension that opens the token shown on the current page on Fomo web. This page says what the extension reads, what it sends and what it keeps.
 
 Last updated: 16 December 2026
 

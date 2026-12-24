@@ -4,14 +4,14 @@ import { matchPatterns } from '../lib/core.js';
 const sites = matchPatterns();
 const manifest = {
   manifest_version: 3,
-  name: 'Fomo Web Helper: Open Any Token on Fomo Terminal',
-  short_name: 'Fomo Helper',
-  version: '2.1.0',
+  name: 'Fomo Terminal: Helper For Fomo Web',
+  short_name: 'Fomo Terminal',
+  version: '2.1.1',
   description: 'Open any token from DexScreener, pump.fun, GMGN, Axiom and more on Fomo web in one click. Independent tool, not by Fomo.',
   minimum_chrome_version: '110',
   icons: { 16: 'icons/icon-16.png', 32: 'icons/icon-32.png', 48: 'icons/icon-48.png', 128: 'icons/icon-128.png' },
   action: {
-    default_title: 'Fomo Web Helper',
+    default_title: 'Fomo Terminal',
     default_popup: 'popup/popup.html',
     default_icon: { 16: 'icons/icon-16.png', 32: 'icons/icon-32.png', 48: 'icons/icon-48.png' },
   },

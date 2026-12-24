@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.1.1 (2026-12-24)
+
+- New name: Fomo Terminal: Helper For Fomo Web.
+
 ## 2.1.0 (2026-12-16)
 
 - Redirect timer in Settings: pick 0 to 10 seconds. At 0 the token opens on Fomo at once, with no notice.
